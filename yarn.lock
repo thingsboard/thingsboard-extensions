@@ -4757,7 +4757,7 @@ https-proxy-agent@7.0.6, https-proxy-agent@^7.0.1:
     agent-base "^7.1.2"
     debug "4"
 
-hugerte@~1.0.14:
+hugerte@~1.0.15:
   version "1.0.15"
   resolved "https://registry.yarnpkg.com/hugerte/-/hugerte-1.0.15.tgz#66dbc0aaf4e5392ee7f82af72b952df3e9fed8a6"
   integrity sha512-ylo8CIxCOeuVD5yngUXcazEld8ADRrCBoRHqxlh74/dDSUUI036ML7dF5D6RC8pQR3vJeBf2cNsHbJkt7gtXtg==
@@ -7314,9 +7314,9 @@ thenify-all@^1.0.0:
   dependencies:
     any-promise "^1.0.0"
 
-"thingsboard@https://github.com/thingsboard/thingsboard-ui-types.git#release/4.4.2":
-  version "4.4.2"
-  resolved "https://github.com/thingsboard/thingsboard-ui-types.git#78bc5da6738806ab52d2ea5a27c571cd0f6cc317"
+"thingsboard@https://github.com/thingsboard/thingsboard-ui-types.git#release/4.4.2.1":
+  version "4.4.2-1"
+  resolved "https://github.com/thingsboard/thingsboard-ui-types.git#ba6cfcbbe172908ad7effcbf9daeeef616f38191"
   dependencies:
     "@angular/animations" "20.3.34"
     "@angular/cdk" "20.2.14"
@@ -7343,7 +7343,7 @@ thenify-all@^1.0.0:
     angular-gridster2 "~20.2.4"
     angular2-hotkeys "^16.0.1"
     dayjs "1.11.23"
-    hugerte "~1.0.14"
+    hugerte "~1.0.15"
     jquery "^3.7.1"
     leaflet "1.9.4"
     leaflet-polylinedecorator "1.6.0"
