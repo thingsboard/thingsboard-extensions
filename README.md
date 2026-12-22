@@ -4,7 +4,7 @@ This repository contains the **ThingsBoard Extension** codebase. Follow the inst
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) >= 20.20.0
+- [Node.js](https://nodejs.org/) >= 22.12.0
 - [Yarn](https://classic.yarnpkg.com/) >= 1.22.22 (Yarn Classic)
 
 ## Getting Started

@@ -1,7 +1,7 @@
 {
   "name": "thingsboard-extension-widgets",
   "private": true,
-  "version": "4.4.1",
+  "version": "4.4.2",
   "description": "ThingsBoard Extension Widgets",
   "scripts": {
     "ng": "ng",
@@ -12,7 +12,7 @@
     "lint": "ng lint"
   },
   "engines": {
-    "node": ">=20.20.0",
+    "node": ">=22.12.0",
     "yarn": ">=1.22.22 <2",
     "npm": "Please use yarn instead of NPM to install dependencies"
   },
@@ -68,7 +68,7 @@
     "prettier": "^2.8.3",
     "rxjs": "~7.8.2",
     "tailwindcss": "^3.4.19",
-    "thingsboard": "https://github.com/thingsboard/thingsboard-ui-types.git#release/4.4.1",
+    "thingsboard": "https://github.com/thingsboard/thingsboard-ui-types.git#release/4.4.2",
     "ts-node": "^10.9.2",
     "tslib": "^2.8.1",
     "typescript": "~5.9.3",
@@ -76,7 +76,9 @@
     "zone.js": "~0.15.1"
   },
   "resolutions": {
-    "rxjs": "7.8.2",
-    "ip-address": "10.7.6"
+    "vite": "7.3.8",
+    "@angular/build/semver": "7.8.6",
+    "@angular/cli/semver": "7.8.6",
+    "angular-eslint/@angular-eslint/schematics/semver": "7.8.6"
   }
 }
